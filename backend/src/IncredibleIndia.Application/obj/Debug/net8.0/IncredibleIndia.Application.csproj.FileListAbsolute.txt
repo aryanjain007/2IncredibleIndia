@@ -1,0 +1,15 @@
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\bin\Debug\net8.0\IncredibleIndia.Application.deps.json
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\bin\Debug\net8.0\IncredibleIndia.Application.dll
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\bin\Debug\net8.0\IncredibleIndia.Application.pdb
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\bin\Debug\net8.0\IncredibleIndia.Domain.dll
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\bin\Debug\net8.0\IncredibleIndia.Domain.pdb
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.csproj.AssemblyReference.cache
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.AssemblyInfoInputs.cache
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.AssemblyInfo.cs
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.csproj.CoreCompileInputs.cache
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\Incredib.1F436E39.Up2Date
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.dll
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\refint\IncredibleIndia.Application.dll
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\IncredibleIndia.Application.pdb
+C:\Projects\2IncredibleIndia\backend\src\IncredibleIndia.Application\obj\Debug\net8.0\ref\IncredibleIndia.Application.dll

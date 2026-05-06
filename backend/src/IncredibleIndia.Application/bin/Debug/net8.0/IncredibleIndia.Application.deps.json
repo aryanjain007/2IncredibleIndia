@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "IncredibleIndia.Application/1.0.0": {
+        "dependencies": {
+          "IncredibleIndia.Domain": "1.0.0"
+        },
+        "runtime": {
+          "IncredibleIndia.Application.dll": {}
+        }
+      },
+      "IncredibleIndia.Domain/1.0.0": {
+        "runtime": {
+          "IncredibleIndia.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IncredibleIndia.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IncredibleIndia.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

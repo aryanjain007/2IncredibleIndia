@@ -1,0 +1,6 @@
+@IncredibleIndia.API_HostAddress = http://localhost:5107
+
+GET {{IncredibleIndia.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
